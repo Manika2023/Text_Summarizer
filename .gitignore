@@ -1,0 +1,10 @@
+# Python cache
+__pycache__/
+
+
+# Environment files
+.env
+
+
+# Saved model
+saved_summary_model/
